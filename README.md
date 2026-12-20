@@ -9,7 +9,7 @@ I need a small, custom board to charge a 1S LiPo while pulling a steady 3.3V  fo
   <img src="documentation/panel.jpg" width="32%">
 </p>
 
-# Reference
+# References
 - [TP4057 Datasheet](https://www.lcsc.com/datasheet/C963399.pdf)
 - [DW01 Datasheet](https://www.lcsc.com/datasheet/C181096.pdf)
 - [SK8205 Datasheet](https://www.lcsc.com/datasheet/C5160053.pdf)
